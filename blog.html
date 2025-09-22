@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>blog</title>
+    <style>
+        body{
+            margin: auto;
+            border:5px solid black;
+            width: 1000px;
+            height: 800px;
+        }
+   
+   p{
+    text-align: center;
+    font-size: 30px;   
+    font-weight: bold;
+    color:green;
+   }
+   h3{
+    color: rgb(240, 22, 47);
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+   }
+    p::first-letter{
+        color: red;
+        font-size: 50px;
+        font-weight: bold;
+    }
+    p::first-line{
+        font-weight: bold;
+        font-size: 40px;
+    }
+     blockquote {
+      margin: 20px 0;
+      padding: 10px 20px;
+      border-left: 4px solid #888;
+      background: #f9f9f9;
+      font-style: italic;
+      position: relative;
+      font-size: 30px;
+    }
+
+    blockquote::before {
+      content: "“";
+      font-size: 30px;
+      color: #888;
+      position: absolute;
+      left: 10px;
+      top: -5px;
+    }
+        a:link{                     
+            color: blue;
+            font-size: 30px; 
+            text-decoration: none;   
+            margin:30px ;
+        }
+        a:visited{
+            color:purple;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+        h4 + h4 {
+      color: darkred;
+      text-align:right ;
+      font-size: 30px;
+        margin-right: 20px;
+    }
+    .foot {
+      font-size: 30px;
+      color: #08f02fef;
+      text-align: left;
+      margin-left: 20px;
+    }
+
+
+
+    </style>
+</head>
+<body>
+    <h3><u>sports blog</u></h3>
+   <h3> <u>author:</u>wick</h3>
+   <p>Sports are very important in our life
+They help us stay healthy, Strong and active. Sports keeps our body fit and prevents diseases. It also makes us Feel happy and reduces stress</p>
+      <blockquote>Never say never because limits, like fears, are often just illusions.</blockquote>
+     <a href="#first"> click here...</a>
+     <h4 class="foot">football</h4>
+     <h4>cricket</h4>
+
+
+</body>
+</html>

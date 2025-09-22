@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>simple web page</title>
+    <style>
+        body{
+            margin:100px;
+        }
+        h1 {
+            color: blue;
+            text-align: center;
+            text-decoration: underline;
+        }
+     div p {
+            font-size: 30px;
+            font-weight: bold;
+        }
+        p::first-letter {
+            color: red;
+            font-size: 50px;
+            font-weight: bold;
+        }
+        h3{
+            font-size: 30px;
+            font-weight: bold;
+        }
+        div+h3{
+            color: green;
+        }
+        div ul li::first-line a{
+            color: red;
+            font-size: 30px; 
+        }
+        a:link{                     
+            color: blue;
+            font-size: 30px; 
+            text-decoration: none;   
+        }
+        a:visited{
+            color:purple;
+        }
+        a:hover{
+            text-decoration: underline;
+        }
+
+    </style>
+</head> 
+<body>
+    <h1>Heading</h1>
+<div>
+    <p>first paragraph</p>
+    <p>second paragraph</p>
+    </div>
+<div>
+   <h3>first Heading</h3>
+   </div>
+   <h3>second Heading</h3>
+<div>
+    <ul>
+     <li ><a href="#first">first link</a></li>
+     <li><a class="link" href="#second">second link</a></li>
+     <li><a class="link" href="#third">third link</a></li>
+     </ul>
+     </div>
+        
+
+
+</body>
+</html>
