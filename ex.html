@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Simple Blog Post</title>
+  <style>
+    /* Blog Post Container */
+    .blog-post {
+      width: 600px;
+      margin: 50px auto;
+      padding: 20px;
+      border: 1px solid #ddd;
+      border-radius: 10px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    .blog-post h2 {
+      margin-bottom: 5px;
+    }
+
+    .author {
+      color: #666;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+
+    /* Paragraph styling */
+    .blog-post p::first-line {
+      font-weight: bold;
+    }
+
+    .blog-post p::first-letter {
+      font-size: 2em;
+      color: darkred;
+      font-weight: bold;
+    }
+
+    /* Blockquote with pseudo-element */
+    blockquote {
+      margin: 20px 0;
+      padding: 10px 20px;
+      border-left: 4px solid #888;
+      background: #f9f9f9;
+      font-style: italic;
+      position: relative;
+    }
+
+    blockquote::before {
+      content: "“";
+      font-size: 2em;
+      color: #888;
+      position: absolute;
+      left: 10px;
+      top: -5px;
+    }
+
+    /* Anchor pseudo-classes */
+    a:link {
+      color: blue;
+      text-decoration: none;
+    }
+
+    a:visited {
+      color: purple;
+    }
+
+    a:hover {
+      color: darkorange;
+      text-decoration: underline;
+    }
+
+    /* Adjacent sibling selector */
+    h4 + h4 {
+      color: darkred;
+      margin-left: 20px;
+    }
+
+    .h4-container {
+      display: flex;
+      gap: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="blog-post">
+    <h2>My First Blog Post</h2>
+    <div class="author">By Jane Doe</div>
+
+    <p>
+      Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aenean imperdiet, 
+      neque et bibendum blandit, nunc est faucibus magna, vel malesuada mauris orci a lorem. 
+      Praesent vel orci a odio aliquam vulputate.
+    </p>
+
+    <blockquote>
+      This is a highlighted quote from the blog post content.
+    </blockquote>
+
+    <p>
+      Check out more on my <a href="#">website</a>.
+    </p>
+
+    <div class="h4-container">
+      <h4>Section One</h4>
+      <h4>Section Two</h4>
+    </div>
+  </div>
+</body>
+</html>

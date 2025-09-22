@@ -1,0 +1,38 @@
+
+/* Make only the first line of each paragraph bold */
+.main-section p::first-line {
+	font-weight: bold;
+}
+
+/* Make only the first letter of each paragraph red and larger */
+.main-section p::first-letter {
+	color: red;
+	font-size: 2em;
+}
+
+/* Use adjacent sibling selector to color only the second h3 green */
+.container h3 + h3 {
+	color: green;
+}
+
+/* Style the first link in the list red */
+.link-list ul li:first-child a {
+	color: red;
+}
+
+/* All normal links blue, visited links purple, hovered links underlined */
+.link-list a:link {
+	color: blue;
+}
+.link-list a:visited {
+	color: purple;
+}
+.link-list a:hover {
+	text-decoration: underline;
+}
+
+/* Use descendant selector as a combinator to style section h2 */
+.main-section h2 {
+	text-transform: uppercase;
+	letter-spacing: 2px;
+}
